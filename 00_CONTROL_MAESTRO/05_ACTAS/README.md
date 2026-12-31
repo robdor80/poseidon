@@ -1,0 +1,2 @@
+# Actas
+Registrar actuaciones reales con ID, fecha, autoridad, alcance, evidencia y resultado. Tipos: apertura, aprobación, ratificación, suspensión, reapertura y cierre. Una ratificación identifica SHA auditado, dictamen, reservas y autoridad; si cambia el alcance o SHA, reevaluar evidencia. El cierre exige integración verificada cuando proceda y registro de pendientes. No crear actas retrospectivas sin fuente. El mandato de 31/12/2026 autoriza desarrollo de las cinco fases, no acredita auditoría ni fusión.
