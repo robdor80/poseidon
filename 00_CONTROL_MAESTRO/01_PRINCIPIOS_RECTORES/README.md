@@ -1,0 +1,3 @@
+# Principios rectores
+
+POSEIDÓN es un videojuego 2D de decisiones en tiempo real, no un simulador técnico de submarinos. El jugador posee una superioridad tecnológica ficticia abrumadora; el desafío es la evolución autónoma del mundo y sus poblaciones. CoreRPG es el núcleo externo; la IA narrativa es secundaria. Se prevén ramificaciones de partidas. Prioridad externa: CoreRPG; aquí se avanza pausadamente en diseño. Investigación pública a cargo del asistente; decisiones creativas a cargo del usuario. Máxima suficiencia funcional y mínima información innecesaria. Fecha inicial pendiente. Clasificar fuentes como real verificado, estimación, ficción plausible o ciencia ficción. No duplicar capacidades nacionales en organizaciones colectivas.
