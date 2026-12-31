@@ -1,0 +1,6 @@
+# Gobierno y política de trabajo
+Complementa los principios existentes sin sustituirlos. Mandato del director de 31/12/2026: gestión documental, técnica y organizativa delegada a ChatGPT; autoridad creativa y estratégica reservada al director.
+El asistente investiga fuentes públicas, selecciona información funcional y documenta incertidumbre. No confunde hechos, estimaciones, ficción plausible y ciencia ficción. No convierte ausencia de datos en cero ni una hipótesis en canon.
+Sol Instant por defecto; Medio para dependencias o contradicciones complejas; Alto para arquitectura o contratos críticos cuando resulte necesario. Justificar y solicitar el cambio antes de escalar; regresar a Instant al terminar. No atribuir al modelo capacidades o resultados no comprobados.
+No fijar trama, fecha inicial, identidad, dimensiones, tecnología de interfaz ni otras decisiones creativas sin autorización. Ante una duda estratégica, aislar el bloqueo y continuar tareas independientes.
+Toda actuación debe ser trazable a una fuente, encargo, PR o evidencia. No declarar auditorías, pruebas ni ratificaciones inexistentes. La autorización de desarrollo no equivale a aprobación de cualquier cambio de alcance.
