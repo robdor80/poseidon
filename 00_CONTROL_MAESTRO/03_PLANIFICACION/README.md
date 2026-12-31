@@ -1,0 +1,5 @@
+# Planificación
+Prioridad externa: CoreRPG. POSEIDÓN avanza de forma sostenible en diseño documental; no hay fechas de entrega impuestas.
+CM-01 autorizado el 31/12/2026: 1 gobierno y arquitectura; 2 decisiones, contratos y peticiones; 3 planificación y estado; 4 actas, auditorías y plantillas; 5 revisión, auditoría independiente y ratificación.
+Tras constituir Control Maestro: inventariar áreas y dependencias, definir necesidades de diseño y canon, investigar datos funcionales con fecha de referencia explícita, formalizar sistemas jugables y contratos, preparar integración y validación cuando exista autorización. Orden revisable; fecha inicial y tecnología de interfaz pendientes de decisión.
+Cada encargo especifica objetivo, alcance, exclusiones, entregables, dependencias, criterios de aceptación y autoridad. Consultar main y PR abiertas antes de iniciar; usar rama propia, evitar cambios fuera del área, publicar PR con evidencia y comunicar impactos. No iniciar implementación por mera existencia de carpetas. Replanificar por bloqueos, no por porcentajes ficticios.
