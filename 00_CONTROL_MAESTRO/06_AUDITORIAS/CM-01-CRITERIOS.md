@@ -1,4 +1,2 @@
 # CM-01 — criterios de revisión integral
-Estado: pendiente de dictamen independiente.
-Comprobar las diez subcarpetas y su índice; preservación de DEC-001, DEC-002, principios y ESTADO.md; política Instant/Medio/Alto; autoridad creativa; frontera CoreRPG; coherencia de estados y procedimientos; enlaces relativos; ausencia de resultados inventados; alcance limitado a 00_CONTROL_MAESTRO.
-La PR debe identificar base y head reales. Verificar los archivos publicados y solicitar auditoría sobre ese SHA. No registrar certificación, fusión ni cierre antes de evidencia.
+REV-01 histórica: [registro](REGISTRO.md). REV-02 pendiente de dictamen independiente. Verificar H01 PGAD y circuito real; H02 panel, mandato y flujo; H03 rutas y propiedad canónica; H04 seis modelos, registros y autoridad. R01 pendiente no bloqueante, fuera de alcance raíz. Verificar diez subcarpetas, enlaces, preservación DEC-001/002, principios y ESTADO.md, política Sol, autoridad creativa, frontera CoreRPG y ausencia de resultados inventados. Comparar base y HEAD reales, comprobar regresiones y alcance exclusivo 00. No declarar certificación, fusión o cierre antes de evidencia.

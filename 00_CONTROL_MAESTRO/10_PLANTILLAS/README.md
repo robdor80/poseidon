@@ -1,16 +1,3 @@
 # Plantillas
-Conservar [ESTADO.md](ESTADO.md) como plantilla de entidad estatal. Campos comunes: ID, versión, estado, responsable, fecha, fuentes, dependencias, criterios de aceptación y evidencia. Los campos desconocidos se marcan pendientes, no se inventan.
-| Tipo | Campos adicionales |
-|---|---|
-| Encargo | Objetivo, alcance, exclusiones, entregables, autorización |
-| Decisión | Autoridad, alternativas, justificación, consecuencias, sustituciones |
-| Acta | Actuación, PR/SHA, resultado, reservas, siguiente acción |
-| Auditoría | Base/head, revisión, criterios, hallazgos con prioridad y evidencia, dictamen |
-| Contrato | Productor/consumidor, entradas/salidas, unidades, invariantes, errores, compatibilidad, pruebas |
-| Petición CoreRPG | Necesidad genérica, evidencia de carencia, impacto, alternativa, aceptación, expediente externo |
-| Organización | Identidad, miembros referenciados, competencias, reglas, fuentes y vigencia |
-| Personaje | Identidad, canon aprobado, relaciones, motivaciones, límites, incertidumbre |
-| Tecnología ficticia | Función jugable, restricciones, dependencias, clasificación de ficción, aprobación |
-| Sistema jugable | Objetivo, reglas, estados, transiciones, casos límite, requisitos de núcleo, pruebas |
-| Dato factual | Valor, unidad, fecha de referencia, fuente, certeza, utilidad, dependencias |
-Usar Markdown y referencias relativas cuando proceda. No rellenar registros de ejemplo como hechos.
+Preservar [ESTADO.md](ESTADO.md). Modelos administrativos copiables: [encargo](ENCARGO.md), [decisión](DECISION.md), [acta](ACTA.md), [auditoría](AUDITORIA.md), [contrato](CONTRATO.md), [petición CoreRPG](PETICION_CORERPG.md). Campos desconocidos: pendiente, nunca inventar.
+Para futuros documentos: ID, versión, estado, responsable, fecha, fuentes, dependencias, aceptación y evidencia. Organización: identidad, miembros referenciados, competencias, reglas, vigencia. Personaje: identidad, canon, relaciones, motivaciones, límites. Tecnología ficticia: función, restricciones, dependencias, clasificación, aprobación. Sistema jugable: objetivo, reglas, estados, transiciones, casos límite, requisitos de núcleo, pruebas. Dato factual: valor, unidad, fecha, fuente, certeza, utilidad, dependencias. Evolucionar al desarrollar cada área.
