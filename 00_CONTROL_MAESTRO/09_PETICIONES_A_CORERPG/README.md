@@ -1,0 +1,3 @@
+# Peticiones a CoreRPG
+Registro inicial: ninguna petición formal creada en esta fase. Detectar necesidad genérica, comprobar evidencia disponible del núcleo, describir caso de uso y criterio de aceptación sin nombres ni reglas específicas de POSEIDÓN en el requisito genérico. Registrar ID, origen, prioridad, impacto, alternativas, dependencia y enlace al expediente externo cuando exista.
+Estados: detectada, analizada, remitida, aceptada externamente, implementada externamente, verificada en integración, descartada. No declarar aceptación externa sin evidencia. La remisión y desarrollo se realizan en el proyecto CoreRPG bajo su propia autoridad; esta conversación no modifica ese repositorio. Mantener el bloqueo local explícito y avanzar trabajo independiente.

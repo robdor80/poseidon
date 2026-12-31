@@ -1,0 +1,3 @@
+# Contratos
+Registro inicial sin contratos técnicos certificados. Cada contrato identifica productor, consumidor, versión, propietario, entradas/salidas, unidades, identidad, invariantes, errores, dependencias, compatibilidad, pruebas y evidencia de aceptación. Estados: borrador, acordado, verificado, sustituido. Un contrato acordado no demuestra implementación.
+Antes de modificar un contrato, identificar consumidores afectados y plan de migración. No asumir API ni capacidades de CoreRPG: referenciar versión, ruta y evidencia verificable; si faltan, registrar petición. No duplicar datos canónicos entre áreas. Los contratos creativos respetan decisiones del director.
