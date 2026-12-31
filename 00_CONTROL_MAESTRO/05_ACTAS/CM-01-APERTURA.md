@@ -1,0 +1,4 @@
+# Acta de registro de apertura CM-01
+Fecha del mandato: 31/12/2026. Registro documental: 01/01/2027. Autoridad: director de POSEIDÓN. Responsable delegado: ChatGPT / Control Maestro.
+Fuente: conversación del proyecto «00_Control Maestro», mandato inicial y autorización explícita «Ok, pues tienes luz verde para crear Control Maestro mediante sus 5 CM....adelante»; política Sol Instant por defecto con escalado justificado previa autorización. Evidencia pública de entrega: [PR #1](https://github.com/robdor80/poseidon/pull/1), cinco commits, HEAD REV-01 d3d369dcd8424e1008c62dd884fff03d8db47790. No publicar conversación privada íntegra.
+Alcance: constitución organizativa de las diez subcarpetas, sin lore, implementación ni cambios CoreRPG. Estado: autorizado, entrega inicial auditada FAIL focal; director autorizó H01–H04 el 01/01/2027. R01 fuera del alcance de subsanación. Pendiente REV-02, ratificación e integración; esta acta no las acredita.
