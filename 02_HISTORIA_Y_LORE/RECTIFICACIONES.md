@@ -41,7 +41,7 @@ Autoridad: director en entrevista Historia y Lore y sus correcciones expresas, i
 | P-05 | Eventos posteriores a muerte definitiva: disparadores sustituto/Ejecutor, autoridad y control de partida | Posibilidad aprobada, transición no cerrada. |
 | P-06 | Revelación a grupo no gubernamental / sospechas sin pruebas / umbral de confirmación | Gobierno confirmado activa; individuo aislado no necesariamente. Otros umbrales y eventos de filtración a definir sin asumir equivalencia automática. |
 | P-07 | Probabilidades y modelos predictivos, fiabilidad por dispositivo, latencias, límites de información | Sin porcentajes universales ni precisión inventada; 90–95% orientativo, alcance sensorial según fuente. |
-| P-08 | Factores máximos y ritmo de tiempo, aplicación de órdenes preparadas en pausa, política de azar y límites reales de ramas | Pausa/causalidad aprobadas; reanudar para ejecutar es diseño propuesto. Contratos y mediciones pendientes. |
+| P-08 | Factores máximos y ritmo de tiempo, aplicación de órdenes preparadas en pausa, política de azar y capacidad técnica de ramas | Pausa/causalidad aprobadas. Admisión, publicación y ejecución de órdenes preparadas en pausa: P, no decisión autoral; ejecutar al reanudar es solo propuesta. Ramificaciones sucesivas sin límite artificial aprobadas (H02-01); contratos, capacidad de recursos y mediciones pendientes. |
 | P-09 | Fecha exacta llegada 2022, actualización de datos contemporáneos y corte si faltan datos | Año fijo; mecanismo y granularidad histórica a diseñar. No fingir estado real si falta. |
 | P-10 | Mapa mundial interactivo por capas | 27.09 sin respuesta, propuesta de interfaz (11), no canon. |
 | P-11 | Frecuencia exacta de sondas y criterio/forma de mentoría | Más frecuente tras prueba, autorización para mentor; sin calendario ni recursos determinados. Si Consejo deniega solicitud o el Regente no quiere mentoría pese a considerar digna a humanidad, detalle de continuidad pendiente. |
@@ -66,3 +66,11 @@ Las aperturas no impiden documentar LORE-01; sí impiden considerar listos los c
 | H01-05 | LC09-11, LC11-13 | Propuesta | Forma de nave y mapa pendientes, sin aprobación definitiva. |
 
 Confirmación conjunta del director recibida tras enumerar los tres puntos de REV-02; aquí solo se aplica a dimensiones y velocidad. No publicar entrevista privada. Otros localizadores LC conservan su fuente original y las limitaciones de cotejo de REV-01; H02 se tramita aparte.
+
+## Validación H02
+
+| Localizador | LC | Tipo | Alcance |
+|---|---|---|---|
+| H02-01 | LC15-08 | A expresa | Director, 02/01/2027, confirmación conjunta de los tres puntos solicitados para REV-02, punto 3: nuevas ramificaciones dentro de otras ramificaciones, sin límite artificial salvo recursos informáticos disponibles. No constituye garantía de capacidad ni contrato técnico. |
+| H02-02 | LC15-05 | A expresa | Pausa absoluta sin avance del mundo, consulta y planificación (25.07). |
+| H02-03 | P-08 | P | Admisión, publicación y ejecución de órdenes durante pausa; pendiente de diseño. No modifica LC15-06/07. |
