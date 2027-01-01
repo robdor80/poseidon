@@ -41,3 +41,6 @@ Todo es posible dentro de la coherencia del universo simulado; nada está predet
 
 ## Pendientes
 Historia y naturaleza del Poseidón y subordinados, día inicial exacto, granularidad y viabilidad técnica, contratos y solicitudes a CoreRPG. Consolidar en documentos funcionales GDD-01 a GDD-05, remitir a Control Maestro y auditar conjuntamente en GDD-06 según instrucción del director.
+
+## Referencia autoral R01
+Cada ID Q-01–29 identifica su respuesta individual del director en entrevista 01_Diseño videojuego, 31/12/2026–01/01/2027; cotejo independiente individual TOTAL REV-01. [Matriz funcional](TRAZABILIDAD.md). No se publican enlaces privados ni se alteran aprobaciones.
