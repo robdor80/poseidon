@@ -9,7 +9,7 @@ Autoridad: director en entrevista Historia y Lore y sus correcciones expresas, i
 |---|---|---|---|
 | R-01 | Descripciones de eones y, más tarde, «miles de millones de años» | Número explícito: civilización de ~129 millones, energética ya hace ~65–66 millones. La duración multimillonaria de residencia/evolución contradice ese orden si se toma literalmente; no asignar duración ni resolver por invención. Conservar «antiquísima» y pedir precisión solo si importa. | LC01-03/11, 20.07–08 y 24.11/15 |
 | R-02 | Intervención «entre neandertales y Homo sapiens» y 65 millones | Ficción de evolución favorecida de homínidos hacia sapiens sin definir árbol genealógico real; referencia temporal aproximada 65–66 millones (estimación en conversación, no nueva investigación). No presentar intervención como historia real. | LC04-01/02 |
-| R-03 | 1.500×300×300 m; propuestas 161 m y 60 m; diversas mangas | 200 m eslora, 30/20/25 m mangas por sección y 20 m calado; geometría genérica aprobada, no plano final. | LC07-03/04 |
+| R-03 | 1.500×300×300 m; propuestas 161 m y 60 m; diversas mangas | 200 m eslora, 30/20/25 m mangas por sección y 20 m calado; geometría genérica aprobada, no plano final. | LC07-03/04; H01-01/03 |
 | R-04 | Base industrial gigante original y autarquía de fabricación | Eliminar grandes fábricas; nave estelar abastece y puede producir actualizaciones; replicación confirmada en conjunto, alcance exacto por plataforma abierto. | LC07-13/15; LC09-05 |
 | R-05 | Teletransporte descrito genéricamente como capacidad del submarino | Solo nave posee equipo propio; Poseidón solicita servicio. | LC08-06; LC09-03/04 |
 | R-06 | Invisibilidad absoluta sin matices | Virtualmente indetectable si lo desea; efectos físicos excepcionales pueden delatar anomalías, no vulnerabilidad inventada. | LC07-08 |
@@ -54,3 +54,15 @@ Autoridad: director en entrevista Historia y Lore y sus correcciones expresas, i
 | P-18 | Aplicación del criterio de no segunda oportunidad a colonias recientemente independizadas | Mantener regla contra la misma civilización reincidente y responsabilidad particular de ramas independientes; no extrapolar sanción automática sin contexto. |
 
 Las aperturas no impiden documentar LORE-01; sí impiden considerar listos los correspondientes contratos de implementación. Flexibilidad narrativa no es promesa técnica ilimitada. No pedir más preguntas de lore por inercia.
+
+## Validaciones H01
+
+| Localizador | LC | Tipo | Evidencia y alcance |
+|---|---|---|---|
+| H01-01 | LC07-03 | Expresa | Director, 02/01/2027, confirmación punto 1: 200 m eslora, mangas 30/20/25 m, calado 20 m. Sustituye dimensiones anteriores. |
+| H01-02 | LC07-05 | Expresa | Director, 02/01/2027, confirmación punto 2: máximo 150 nudos en superficie e inmersión. |
+| H01-03 | LC07-04 | Contextual | Aprobación de esquema en entrevista; forma general, no plano definitivo. Antecedente visual no recuperado por Data. |
+| H01-04 | LC07-17 | Contextual | Lista interior provisional; no especificación cerrada. |
+| H01-05 | LC09-11, LC11-13 | Propuesta | Forma de nave y mapa pendientes, sin aprobación definitiva. |
+
+Confirmación conjunta del director recibida tras enumerar los tres puntos de REV-02; aquí solo se aplica a dimensiones y velocidad. No publicar entrevista privada. Otros localizadores LC conservan su fuente original y las limitaciones de cotejo de REV-01; H02 se tramita aparte.
