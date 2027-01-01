@@ -9,9 +9,9 @@ Ciencia ficción; no ingeniería naval, especificaciones de fabricación u opera
 |---|---|---|---|
 | LC07-01 | A | Nombre Poseidón elegido por simbología de mitología humana; no vocablo Iksent. | Pregunta final 5 |
 | LC07-02 | A | Única base principal móvil, opera sumergida y en superficie acuática; no vuela ni viaja por espacio, depende de nave para despliegue. | Poseidón; 08 |
-| LC07-03 | A | Eslora 200 m; manga proa 30 m, centro 20 m, popa 25 m; calado 20 m. Sustituye toda geometría anterior. | Último esquema y aprobación |
-| LC07-04 | A | Silueta orgánica no lineal, ensanchamiento proa, cintura y ligero ensanchamiento popa; sin castillo/torre ni periscopio; elementos extraterrestres visuales pendientes. | Forma general aprobada |
-| LC07-05 | A | Velocidad máxima 150 nudos (277,8 km/h) en superficie y sumergido. | 01.01 |
+| LC07-03 | A | Eslora 200 m; manga proa 30 m, centro 20 m, popa 25 m; calado 20 m. Sustituye toda geometría anterior. | Validación director H01-01 (02/01/2027) |
+| LC07-04 | A* | Silueta orgánica no lineal, ensanchamiento proa, cintura y ligero ensanchamiento popa; sin castillo/torre ni periscopio; elementos extraterrestres visuales pendientes. | Aprobación contextual de esquema; H01-03 |
+| LC07-05 | A | Velocidad máxima 150 nudos (277,8 km/h) en superficie y sumergido. | Validación director H01-02 (02/01/2027) |
 | LC07-06 | A | Acceso a todas las profundidades terrestres, incluida fosa de Marianas (~11 km), sin pérdida por presión en operación normal. | 01.02; 03 |
 | LC07-07 | A | Propulsión direccional tipo toberas; muy ágil para tamaño; ascensos/descensos/giros eficaces; gravedad, inercia y medio se respetan. No imponer maniobrabilidad tridimensional absoluta. | 01.03 |
 | LC07-08 | A | Camuflaje/invisibilidad óptica y radar; virtualmente indetectable por medios humanos si no desea ser detectado; las perturbaciones físicas (olas, estela, ruido a máxima velocidad) pueden excepcionalmente delatar anomalías. No modelar vulnerabilidades artificiales. | 01.04; 02.01 |
