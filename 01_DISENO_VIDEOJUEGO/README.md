@@ -29,3 +29,5 @@ Control Maestro PR #1 pendiente de ratificación; sus reglas propuestas se aplic
 
 ## Entrevista creativa
 Q-01–Q-29 aprobadas por el director y recogidas en [registro de preguntas](PREGUNTAS.md). Consolidación funcional y auditoría integral pendientes.
+
+- [Consolidación funcional GDD-01–05](CONSOLIDACION.md): índice de los doce documentos de diseño y puertas pendientes.
