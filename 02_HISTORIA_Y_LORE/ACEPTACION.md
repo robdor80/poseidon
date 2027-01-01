@@ -14,7 +14,7 @@ Orden: ejecutar LORE-01.1–01.6 de una vez; modelo Sol Alto autorizado por dire
 
 ## Matriz de revisión documental
 
-1. Cotejar cobertura de LC01–16; especialmente cambios de geometría, origen, formas del Regente, límites naturales vs tecnológicos, autonomía de IA, fuentes de conocimiento, soberanía y mandato, asistencia y resoluciones. Revisar 191 A / 3 A* / 2 P, no confundir tablas de propuestas anteriores.
+1. Cotejar cobertura de LC01–16; especialmente cambios de geometría, origen, formas del Regente, límites naturales vs tecnológicos, autonomía de IA, fuentes de conocimiento, soberanía y mandato, asistencia y resoluciones. Revisar 190 A / 4 A* / 2 P, no confundir tablas de propuestas anteriores.
 2. Cotejar R-01–22, P-01–18; no ocultar contradicciones cronológicas, colonización/reincidencia, revelación y desenlaces. Las últimas correcciones son vinculantes para propuesta, no borrar registros GDD históricos.
 3. Verificar identidad y ubicación canónica, referencias entre áreas y enlaces; no duplicar fichas ni alterar 13_SUPRAESTADO, 11/12, resto de datos o motor. Vigente orientación de tierra real y ficción clara.
 4. Verificar trazabilidad de C-01–12 y evidencia externa real; exigir contratos/pruebas antes de implementación. No modificar CoreRPG ni afirmar aceptación externa. Pruebas de software no aplicables a documentos; verificar si existen CI pertinentes, distinguir ausencia de ejecuciones de PASS.
@@ -25,3 +25,5 @@ Orden: ejecutar LORE-01.1–01.6 de una vez; modelo Sol Alto autorizado por dire
 Evidencia de comprobaciones del desarrollador se añadirá a PR al verificar archivos publicados. La revisión de fuentes de entrevista por tercero puede estar limitada por no publicar conversaciones privadas completas; Data debe declarar qué puede cotejar y solicitar evidencia adicional por canal autorizado si es imprescindible. No declarar exhaustividad independientemente certificada por mera revisión propia.
 
 Siguiente: dictamen Data, corrección de hallazgos y ratificación por Control Maestro; fusión solo con autorización y puertas satisfechas. En otro encargo se desarrollarán datos/Content Pack/sistemas/interfaz conforme a propiedad de áreas.
+
+Subsanación H01: consultar [validaciones](RECTIFICACIONES.md#validaciones-h01); las cifras dimensionales y velocidad cuentan con confirmación expresa posterior. No declarar cotejo independiente de todos los antecedentes privados.
