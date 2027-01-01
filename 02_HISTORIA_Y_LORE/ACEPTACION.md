@@ -31,3 +31,9 @@ Subsanación H01: consultar [validaciones](RECTIFICACIONES.md#validaciones-h01);
 Subsanación H02: [validación](RECTIFICACIONES.md#validación-h02). LC15-06/07 intactos; LC15-08 A por confirmación expresa posterior, LC15-05 A solo para pausa sin avance, política de órdenes P-08 pendiente. No se implementan guardados ni interfaz.
 
 Subsanación H03: comprobar que LC16-01, R-09 y el [addendum GDD](../01_DISENO_VIDEOJUEGO/ACTUALIZACION_LORE-01.md) sustituyen inequívocamente Q-28 en alcance jugable, sin modificar su texto histórico. Distinguir preparación orbital autorizada y apoyo/detección de campaña espacial excluida. Mantener LC16-02: ventana principal 50–100 años, horizonte orientativo ~500 sin techo absoluto firme. No ampliar alcance sin decisión expresa futura del director.
+
+## Reservas REV-01 (P3)
+
+- R-LORE-01: panel y planificación regularizados con PR #2/#3 integradas y área 03 parcial; acta y HEAD definitivo de PR #4 se registran en su expediente al proceder. No reabrir PR anteriores.
+- R-LORE-02: trazabilidad y condiciones de consolidación en [candidatos](../00_CONTROL_MAESTRO/09_PETICIONES_A_CORERPG/LORE-01_CANDIDATOS.md); consolidación formal tras ratificación, sin duplicados ni asignación externa.
+- R-LORE-03: futuros datos de mundo distinguirán premisa ficticia, inferencia y hecho público fechado con fuente/corte/certeza. No convertir ejemplos o capacidades abstractas en procedimientos reales, datos privados auténticos, objetivos operacionales o reacciones predeterminadas. Plan personal reservado, no dependencia. No ampliar lore por exhaustividad enciclopédica.
