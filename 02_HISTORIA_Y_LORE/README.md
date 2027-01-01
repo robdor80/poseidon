@@ -15,7 +15,7 @@ Fuente: entrevista Historia y Lore del proyecto POSEIDÓN, desde revelación ini
 | LC-10/11 IA, vigilancia y conocimiento | [IA](../03_SUBMARINO_POSEIDON/IA.md) |
 | LC-14 Inicio, LC-15 tiempo/guardado, LC-16 alcance | [Cronología y partida](03_CRONOLOGIA_Y_PARTIDA.md) (GDD/10/11 propietarios de desarrollo funcional) |
 
-Índice de decisiones de entrevista: 196 registros, 190 A (clasificación documental de aprobación expresa, no certificación independiente de cada antecedente), 4 A* (respuesta contextual, incluye aprobación provisional), 2 P (no aprobados). No son 196 aprobaciones. IDs locales persistentemente trazables: LC01: 13; LC02: 18; LC03: 8; LC04: 7; LC05: 22; LC06: 15; LC07: 18; LC08: 11; LC09: 12; LC10: 15; LC11: 13; LC12: 10; LC13: 9; LC14: 8; LC15: 9; LC16: 8. Un mismo registro puede agrupar atributos inseparables; no cuentan como pruebas de software. Ver [rectificaciones y pendientes](RECTIFICACIONES.md): 22 casos R y 18 cuestiones P. [Addendum GDD](../01_DISENO_VIDEOJUEGO/ACTUALIZACION_LORE-01.md) y [12 necesidades CoreRPG](../00_CONTROL_MAESTRO/09_PETICIONES_A_CORERPG/LORE-01_CANDIDATOS.md).
+Índice de decisiones de entrevista: 196 registros, 191 A (clasificación documental de aprobación expresa, no certificación independiente de cada antecedente), 3 A* (respuesta contextual, incluye aprobación provisional), 2 P (no aprobados). No son 196 aprobaciones. IDs locales persistentemente trazables: LC01: 13; LC02: 18; LC03: 8; LC04: 7; LC05: 22; LC06: 15; LC07: 18; LC08: 11; LC09: 12; LC10: 15; LC11: 13; LC12: 10; LC13: 9; LC14: 8; LC15: 9; LC16: 8. Un mismo registro puede agrupar atributos inseparables; no cuentan como pruebas de software. Ver [rectificaciones y pendientes](RECTIFICACIONES.md): 22 casos R y 18 cuestiones P. [Addendum GDD](../01_DISENO_VIDEOJUEGO/ACTUALIZACION_LORE-01.md) y [12 necesidades CoreRPG](../00_CONTROL_MAESTRO/09_PETICIONES_A_CORERPG/LORE-01_CANDIDATOS.md).
 
 ## Criterios de este canon
 
@@ -36,3 +36,5 @@ No confundir aprobación creativa del director con ratificación documental/impl
 ## Trazabilidad H01
 
 Cada ID LC identifica de forma estable la fila propietaria y su localizador temático original. A distingue afirmación expresa registrada por el desarrollador; A* aprobación contextual; P propuesta. El cotejo externo de REV-01 no recuperó las preguntas del asistente: no equivale a certificar todos los antecedentes. Las respuestas breves sin antecedente recuperable no acreditan por sí solas una aprobación expresa. Véase [validaciones H01](RECTIFICACIONES.md#validaciones-h01).
+
+H02: LC15-08 confirmado expresamente; LC15-05 conserva exclusivamente la pausa aprobada, con política de órdenes separada en P-08. [Validación H02](RECTIFICACIONES.md#validación-h02). Se mantienen 196 filas LC y 18 cuestiones P; P-08 no es una fila LC adicional.
