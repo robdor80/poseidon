@@ -29,3 +29,5 @@ Siguiente: dictamen Data, corrección de hallazgos y ratificación por Control M
 Subsanación H01: consultar [validaciones](RECTIFICACIONES.md#validaciones-h01); las cifras dimensionales y velocidad cuentan con confirmación expresa posterior. No declarar cotejo independiente de todos los antecedentes privados.
 
 Subsanación H02: [validación](RECTIFICACIONES.md#validación-h02). LC15-06/07 intactos; LC15-08 A por confirmación expresa posterior, LC15-05 A solo para pausa sin avance, política de órdenes P-08 pendiente. No se implementan guardados ni interfaz.
+
+Subsanación H03: comprobar que LC16-01, R-09 y el [addendum GDD](../01_DISENO_VIDEOJUEGO/ACTUALIZACION_LORE-01.md) sustituyen inequívocamente Q-28 en alcance jugable, sin modificar su texto histórico. Distinguir preparación orbital autorizada y apoyo/detección de campaña espacial excluida. Mantener LC16-02: ventana principal 50–100 años, horizonte orientativo ~500 sin techo absoluto firme. No ampliar alcance sin decisión expresa futura del director.
