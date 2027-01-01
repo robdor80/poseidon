@@ -1,7 +1,7 @@
 # LC-14–16 — Cronología, persistencia y alcance
 
 ID: LORE-LC14-16 | Versión 0.1 | Fecha: 2027-01-02 | Responsable: ChatGPT | Autoridad creativa: director | Estado: inventario para auditoría; sin ratificación.
-A = aprobado explícito; A* = respuesta contextual. Las reglas detalladas pertenecen al GDD/10/11/12; esta síntesis recoge decisiones autorales y precedencia, no implementa mecánicas. Ver [rectificaciones](RECTIFICACIONES.md).
+A = aprobado explícito; A* = respuesta contextual; P = propuesta pendiente. Las reglas detalladas pertenecen al GDD/10/11/12; esta síntesis recoge decisiones autorales y precedencia, no implementa mecánicas. Ver [rectificaciones](RECTIFICACIONES.md).
 
 | ID | Estado | Decisión | Fuente |
 |---|---|---|---|
@@ -17,10 +17,10 @@ A = aprobado explícito; A* = respuesta contextual. Las reglas detalladas perten
 | LC15-02 | A | Acelerar no permite saltar procesos ni acelerar artificialmente progreso de sociedades: integridad y causalidad equivalentes para mismo estado, acciones y condiciones de aleatoriedad. | 25.02; GDD |
 | LC15-03 | A | IA vigila durante avance y alerta con máxima antelación inferible, no solo al consumarse el evento. Alerta detiene aceleración para revisión/decisión del jugador. | 25.04–06 |
 | LC15-04 | A* | Configurar criterios de vigilancia y parada, incluyendo cambios colectivos relevantes y amenazas planetarias; no filtrar hechos desconocidos ni suponer certeza predictiva. | 25.04; GDD Q-16–17 |
-| LC15-05 | A | Pausa permite consulta, planificación e interrupción práctica sin avance del mundo; ejecución efectiva sobre mundo solo al reanudar como propuesta de funcionamiento. Véase P-08. | 25.07 |
+| LC15-05 | A | Pausa permite consulta, planificación e interrupción práctica sin avance del mundo; la política de admisión y publicación de órdenes no forma parte de esta aprobación (P-08). | 25.07 |
 | LC15-06 | A | Guardado ordinario permite reanudar sin deshacer ni volver a estados ordinarios anteriores para evadir consecuencias. | 26.01 |
 | LC15-07 | A | Crear deliberadamente punto de ramificación y explorar alternativas como historias independientes; no modificar rama original. | 26.02 |
-| LC15-08 | A* | Ramificar dentro de ramas sucesivas sin límite artificial adicional a recursos disponibles; respuesta «vale» al punto 26.04, no garantía técnica. | 26.04 |
+| LC15-08 | A | Ramificar dentro de ramas sucesivas sin límite artificial adicional a recursos disponibles; confirmación expresa posterior del director; no garantía técnica. | Validación H02-01, 02/01/2027 |
 | LC15-09 | A | Objetivos corto, medio y sobre todo largo plazo; simulación social y geopolítica de reacciones, no secuencias escritas ni resultados predeterminados. | 26; conversación sobre propósito |
 | LC16-01 | A | Ámbito jugable centrado en Tierra; apoyo orbital y detección sistema solar son medios, no campañas interestelares; expansión espacial humana como lore posible fuera de alcance previsto. | Pregunta final 10 |
 | LC16-02 | A | Ventana principal 50–100 años; horizonte de diseño ~500 años, suficientemente amplio, no techo absoluto inicialmente aunque debe orientar alcance y balance. | Pregunta final 10 |
