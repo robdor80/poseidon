@@ -31,3 +31,7 @@ CM-01 integrado: [acta](https://github.com/robdor80/poseidon/pull/1#issuecomment
 Q-01–Q-29 aprobadas por el director y recogidas en [registro de preguntas](PREGUNTAS.md). GDD-00–05 publicados; GDD-06 pendiente de auditoría y ratificación. Enero 2027 aprobado, día exacto pendiente.
 
 - [Consolidación funcional GDD-01–05](CONSOLIDACION.md): índice de los doce documentos de diseño y puertas pendientes.
+
+## Actualización autoral posterior LORE-01
+
+[Addendum de compatibilidad](ACTUALIZACION_LORE-01.md) preserva Q-01–29 como histórico y documenta las rectificaciones posteriores del director (entre otras, corte contemporáneo dinámico en lugar de enero de 2027 fijo y ámbito jugable terrestre). Propuesta pendiente de ratificación LORE-01; consultar antes de desarrollar consumidores.
