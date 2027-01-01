@@ -9,3 +9,6 @@ Inicio enero de 2027, día exacto pendiente. Poseidón presente con anterioridad
 Partidas sin final preestablecido. Ramificación desde estado guardado crea futuro independiente; no reescribe la rama original. Propuesta de requisitos: conservar identidad de rama y origen, estado causal, memoria, conocimiento, órdenes y estado de incertidumbre necesario para restauración. Política de semillas y reproducibilidad pendiente de CoreRPG; no prometer divergencia automática en cada restauración.
 
 Aceptación: rama nueva no modifica original; restauración conserva estado relevante; fecha inicial no incorpora futuro; no hay final obligatorio. Persistencia y escalabilidad requieren pruebas externas.
+
+## Subsanación H02
+Inicio sin tutorial obligatorio ni desbloqueos de autoridad; autoridad no garantiza éxito. Sin victoria/derrota ni final narrativo impuestos; estados extremos pendientes. Distinguir incertidumbre de nuevas trayectorias de integridad y reproducibilidad de restauración de misma rama; política de semillas pendiente. Aceptación: ramas pueden divergir sin editar original, restauración conserva estado causal.

@@ -9,3 +9,6 @@ Los acontecimientos nacen de decisiones, procesos y circunstancias probabilísti
 Propuesta de registro conceptual: identidad del acontecimiento, fecha, participantes, antecedentes, efectos y evidencia accesible. No es esquema técnico. La narración describe resultados de simulación, no los sustituye. Eventos naturales o sociales requieren modelos adecuados y datos suficientes.
 
 Aceptación: un mismo estado inicial admite trayectorias diferentes; hechos no se inventan por necesidad dramática; un informe falso no modifica por sí mismo el hecho real; consecuencias persisten.
+
+## Subsanación H02
+Separar registro objetivo, interpretaciones, memoria multiescala y procedencia por actor. Eventos pueden alterar fronteras, regímenes, organizaciones y condición de potencia. Aceptación: antecedentes persistentes, mundo sin jugador válido, nuevas trayectorias pueden divergir sin garantía matemática de unicidad.
