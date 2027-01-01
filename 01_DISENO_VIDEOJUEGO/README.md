@@ -1,6 +1,6 @@
 # GDD de POSEIDÓN
 
-ID: GDD-00 | Versión: 0.1 | Estado: borrador estructural | Responsable: ChatGPT | Fecha: 2027-01-01 | Fase: GDD-00
+ID: GDD-00 | Versión: 0.1 | Estado: borrador funcional REV-02 | Responsable: ChatGPT | Fecha: 2027-01-01 | Fase: GDD-00
 
 Infraestructura autorizada por el director; no constituye aprobación de nuevas decisiones creativas. Fuente normativa: [principios](../00_CONTROL_MAESTRO/01_PRINCIPIOS_RECTORES/README.md), [AGENTS](../AGENTS.md). GitHub es fuente permanente. Instant por defecto; escalado justificado y autorizado.
 
@@ -25,9 +25,9 @@ Infraestructura autorizada por el director; no constituye aprobación de nuevas 
 - [Plantilla](PLANTILLA.md)
 - [Aceptación](ACEPTACION.md)
 
-Control Maestro PR #1 pendiente de ratificación; sus reglas propuestas se aplican provisionalmente sin atribuirles ratificación. No implementar CoreRPG ni duplicar canon de otras áreas.
+CM-01 integrado: [acta](https://github.com/robdor80/poseidon/pull/1#issuecomment-8268223576). Rige [PGAD](../00_CONTROL_MAESTRO/06_AUDITORIAS/README.md). No implementar CoreRPG ni duplicar canon de otras áreas.
 
 ## Entrevista creativa
-Q-01–Q-29 aprobadas por el director y recogidas en [registro de preguntas](PREGUNTAS.md). Consolidación funcional y auditoría integral pendientes.
+Q-01–Q-29 aprobadas por el director y recogidas en [registro de preguntas](PREGUNTAS.md). GDD-00–05 publicados; GDD-06 pendiente de auditoría y ratificación. Enero 2027 aprobado, día exacto pendiente.
 
 - [Consolidación funcional GDD-01–05](CONSOLIDACION.md): índice de los doce documentos de diseño y puertas pendientes.

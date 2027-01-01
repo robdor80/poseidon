@@ -1,6 +1,6 @@
 # Consolidación GDD-01–05
 
-Estado: borrador funcional, pendiente de revisión integral y auditoría. Fecha: 2027-01-01.
+Estado: borrador funcional, REV-02 pendiente de auditoría y ratificación. Fecha: 2027-01-01.
 
 - [Identidad y pilares](00_VISION_GENERAL/DISENO.md) — GDD-01; Q-01,02,03,11,21,26,27,28,29.
 - [Experiencia y perspectiva](01_EXPERIENCIA_DEL_JUGADOR/DISENO.md) — GDD-01; Q-01,04,11,12,13,14,16,25,29.
@@ -23,3 +23,6 @@ Estado: borrador funcional, pendiente de revisión integral y auditoría. Fecha:
 
 ## Criterios de auditoría
 Cobertura de Q-01–29; ausencia de canon inventado; primacía causal; separación conocimiento/hechos; órdenes ambiguas consultadas; autonomía y no equilibrio; persistencia y ramas; separación de áreas y dependencias explícitas. Revisar también infraestructura GDD-00. No exigir pruebas de código a un borrador documental.
+
+## REV-02
+H01–H04 y R01 tratados; pendientes de dictamen. [Matriz inversa](TRAZABILIDAD.md), [aceptación TOTAL](ACEPTACION.md). CM-01 integrado, [acta](https://github.com/robdor80/poseidon/pull/1#issuecomment-8268223576). Enero 2027 aprobado, día pendiente.
