@@ -9,3 +9,6 @@ El GDD define requisitos de experiencia, no API. Áreas 02/03/08/09 poseen canon
 Candidatos a solicitudes externas (no contratos acordados): autonomía multidominio y memoria; conocimiento por actor; órdenes delegadas y aclaraciones; tiempo y parada condicionada; persistencia y ramas; incertidumbre reproducible; cambios institucionales y territoriales; evolución tecnológica. Para cada uno exigir versión, evidencia, límites, invariantes y prueba de integración. No afirmar que falta o existe sin inspección del motor.
 
 Aceptación: cada requisito tiene propietario y evidencia pendiente identificada; ninguna API inventada; ningún cambio en CoreRPG desde esta PR. Los contratos formales se tramitan mediante Control Maestro.
+
+## Subsanación H01
+Traspaso: 10 reglas y 11 interfaz para lenguaje natural, horizontes, delegación, consulta, cuatro modalidades de informes y parada configurable; 03/09 medios informativos. Candidatos externos: interpretación, ejecución, conocimiento por actor y tiempo; inspección y contrato vía 00/09 pendientes.
