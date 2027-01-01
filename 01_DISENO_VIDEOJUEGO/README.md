@@ -26,3 +26,6 @@ Infraestructura autorizada por el director; no constituye aprobación de nuevas 
 - [Aceptación](ACEPTACION.md)
 
 Control Maestro PR #1 pendiente de ratificación; sus reglas propuestas se aplican provisionalmente sin atribuirles ratificación. No implementar CoreRPG ni duplicar canon de otras áreas.
+
+## Entrevista creativa
+Q-01–Q-29 aprobadas por el director y recogidas en [registro de preguntas](PREGUNTAS.md). Consolidación funcional y auditoría integral pendientes.
