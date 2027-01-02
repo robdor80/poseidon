@@ -1,6 +1,6 @@
 # Plataforma Iksent y protagonista — referencias canónicas
 
-ID: LORE-03-INDEX | Versión 0.1 | Fecha: 2027-01-02 | Responsable ChatGPT | Estado: canon LORE-01 ratificado e integrado; desarrollo funcional SUB-01.1–9 entregado en propuesta en PR #6, revisión interna integral completada; auditoría independiente pendiente. No ratificado ni integrado el desarrollo de SUB-01.
+ID: LORE-03-INDEX | Versión 0.1 | Fecha: 2027-01-02 | Responsable ChatGPT | Estado: canon LORE-01 ratificado e integrado; desarrollo funcional SUB-01.1–10 ratificado, integrado y cerrado documentalmente en PR #6; área 03 abierta.
 La arquitectura vigente asigna el protagonista a esta área. Las fichas siguientes son la fuente documental de sus atributos y de los medios concretos de la expedición, con ID de decisión de la entrevista. No duplicar en 02, 08 ni 09; 09 puede detallar familias tecnológicas por contrato futuro, referenciando estas fichas.
 
 - [Regente (LC-05)](REGENTE.md)
@@ -29,4 +29,4 @@ Las capacidades pertenecen al universo ficticio. No es manual técnico, simulado
 
 85 subbloques documentales entregados; 91 registros LC de origen, 22 rectificaciones, 18 pendientes/disposiciones, 14 escenarios INT y 12 casos futuros CP para C-01–12. Las autorizaciones de SUB-01.8 y SUB-01.9 en Sol Alto permiten consolidar dependencias y efectuar la revisión integral, no implementar ni aprobar contratos. La revisión interna registra 24 hallazgos de precisión documental tratados, no dictamen independiente. Las cabeceras históricas de fichas reflejan su origen, no el estado vigente de ratificación del lore; prevalece el [acta de cierre](../00_CONTROL_MAESTRO/05_ACTAS/LORE-01-CIERRE.md). P-13 no dependencia, P-14 excluido; P-08 no resuelto. Véase [disposición de pendientes](FUNCIONAL/SUB-01.8.8.md).
 
-**Siguiente fase: SUB-01.10**, auditoría TOTAL independiente tras autorización expresa, conforme a PGAD y a las puertas del Control Maestro. No se ha remitido solicitud todavía. No se ha certificado software ni ejecutado aceptación runtime, no se ha modificado CoreRPG ni formalizado peticiones externas. Sin fusión ni ratificación.
+**SUB-01.10 cerrado:** TOTAL REV-02 PASS_CON_RESERVAS, [acta de cierre](../00_CONTROL_MAESTRO/05_ACTAS/SUB-01-CIERRE.md). No certificación de software; pruebas y contratos futuros pendientes. Siguiente SUB-02: diseño físico y cubiertas, nuevo encargo; no iniciado.
