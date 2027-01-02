@@ -28,7 +28,7 @@ Ciencia ficción; no ingeniería naval, especificaciones de fabricación u opera
 
 ## Registro de revisión SUB-02.1
 
-02/01/2027: el director aprueba 600/100/60/85/45 m y la sección transversal variable. La decisión histórica H01-01 queda superada, no eliminada del historial. Curvas exactas, forma de la tobera y línea de flotación pendientes; geometría conceptual de ficción, no plano de fabricación.
+02/01/2027: el director aprueba 600/100/60/85/45 m y la sección transversal variable. La decisión histórica H01-01 queda superada, no eliminada del historial. Tobera circular única orientable (empuje vectorial ficticio), parcialmente sobresaliente, abrazada por el estrechamiento progresivo de popa; vistas conceptuales superior, lateral y posterior aprobadas por el director. Curvas exactas, diámetro de tobera y línea de flotación pendientes; geometría conceptual de ficción, no plano de fabricación.
 
 ## Capacidades funcionales y servicios
 
