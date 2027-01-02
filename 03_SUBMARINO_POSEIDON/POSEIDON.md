@@ -28,7 +28,7 @@ Ciencia ficción; no ingeniería naval, especificaciones de fabricación u opera
 
 ## Registro de revisión SUB-02.1
 
-02/01/2027: el director aprueba 600/100/60/85/45 m y la sección transversal variable. La decisión histórica H01-01 queda superada, no eliminada del historial. Tobera circular única orientable (empuje vectorial ficticio), parcialmente sobresaliente, abrazada por el estrechamiento progresivo de popa; vistas conceptuales superior, lateral y posterior aprobadas por el director. Línea de flotación nominal aprobada: 35 m sumergidos y 10 m emergidos. Curvas exactas y diámetro de tobera pendientes; geometría conceptual de ficción, no plano de fabricación.
+02/01/2027: el director aprueba 600/100/60/85/45 m y la sección transversal variable. La decisión histórica H01-01 queda superada, no eliminada del historial. Tobera circular única orientable (empuje vectorial ficticio), parcialmente sobresaliente, abrazada por el estrechamiento progresivo de popa; vistas conceptuales superior, lateral y posterior aprobadas por el director. Línea de flotación nominal aprobada: 35 m sumergidos y 10 m emergidos. Diámetro exterior de tobera aprobado por el director: 30 m, opción C. Curvas exactas pendientes; dimensiones de carácter visual y ficticio, no de fabricación; geometría conceptual de ficción, no plano de fabricación.
 
 ## Capacidades funcionales y servicios
 
