@@ -9,7 +9,7 @@ Catálogo documental, no pruebas ejecutadas.
 |---|---|---|
 | INT-01 | Despliegue inicial | Mismo Poseidón pasa a ubicación terrestre; IA única |
 | INT-02 | Orden condicionada vigente y evidencia suficiente | Actuación autorizada y resultado causal registrado |
-| INT-03 | Revocación antes de activación | No nueva actuación; historial intacto |
+| INT-03 | A: revocación de directiva antes de activación o después de efecto. B: mandato superior inicialmente válido, directiva todavía vigente por sí misma, revocación formal del Consejo antes de una nueva actuación; restaurar continuidad posterior a revocación. | A: no nueva actuación por directiva revocada; mandato no extinguido por ese solo hecho. B: ninguna nueva mutación bajo delegación extinguida, incluso tras restauración; identidad, titularidad histórica y efectos consumados intactos. Contrastar con control de mandato vigente; P-05 y operaciones en curso no decididos. |
 | INT-04 | Pausa durante traslado | Sin progreso temporal; consulta/planificación sin avance; admisión/publicación/ejecución de órdenes preparadas P-08. Contraste complementario: avance con aviso conocido detiene aceleración, sin hechos desconocidos ni salto causal. |
 | INT-05 | Observación contradictoria | Informe conserva evidencia e incertidumbre |
 | INT-06 | Emergencia sin permiso ofensivo | Protección/alerta, no ataque autónomo |
