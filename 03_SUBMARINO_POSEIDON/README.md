@@ -1,6 +1,6 @@
 # Plataforma Iksent y protagonista — referencias canónicas
 
-ID: LORE-03-INDEX | Versión 0.1 | Fecha: 2027-01-02 | Responsable ChatGPT | Estado: propuesta documental LORE-01 bajo auditoría.
+ID: LORE-03-INDEX | Versión 0.1 | Fecha: 2027-01-02 | Responsable ChatGPT | Estado: canon LORE-01 ratificado e integrado; desarrollo funcional pendiente. SUB-01.1 en propuesta.
 La arquitectura vigente asigna el protagonista a esta área. Las fichas siguientes son la fuente documental de sus atributos y de los medios concretos de la expedición, con ID de decisión de la entrevista. No duplicar en 02, 08 ni 09; 09 puede detallar familias tecnológicas por contrato futuro, referenciando estas fichas.
 
 - [Regente (LC-05)](REGENTE.md)
@@ -10,3 +10,7 @@ La arquitectura vigente asigna el protagonista a esta área. Las fichas siguient
 - [Índice de canon y trazabilidad](../02_HISTORIA_Y_LORE/README.md)
 
 Las capacidades pertenecen al universo ficticio. No es manual técnico, simulador de conducción ni compromiso de implementación ilimitada.
+
+## SUB-01
+
+[Encargo](SUB-01-ENCARGO.md). [Inventario y trazabilidad](CONSOLIDACION/SUB-01.1.8.md). Las cabeceras históricas de fichas reflejan su origen, no el estado vigente de ratificación; prevalece el [acta de cierre](../00_CONTROL_MAESTRO/05_ACTAS/LORE-01-CIERRE.md). No implica certificación funcional.
