@@ -3,7 +3,7 @@
 Estado: especificación funcional propuesta, 2027-01-02. Director autoriza SUB-01.2; no nueva decisión creativa. Fuente [Poseidón](../POSEIDON.md), LC08-07–09; LC07-17; [rectificaciones](../../02_HISTORIA_Y_LORE/RECTIFICACIONES.md).
 
 ## Canon
-Medicina avanzada cura prácticamente todas las enfermedades y lesiones humanas, regenera órganos y extremidades, no resucita. Longevidad extrema exige transformación profunda. Edición localizada de recuerdos de eficacia variable, no control mental absoluto.
+Medicina avanzada cura prácticamente todas las enfermedades y lesiones humanas, regenera órganos y extremidades, no resucita. Longevidad extrema exige transformación biológica profunda; modificar capacidades humanas es posible, no uso ordinario necesario ni mejora automática. Tecnología de edición neurológica localizada, especialmente olvido de recuerdos concretos, de eficacia variable; no lectura de mentes, telepatía ni control mental absoluto.
 
 ## Comportamiento y datos funcionales
 Servicios abstractos con solicitud, autorización, disponibilidad, estado y resultado registrado. Ciencia produce conocimiento sujeto a evidencia; custodia representa estado y responsabilidad de personas, no procedimientos coercitivos. No fijar protocolos clínicos, tiempos, dosis ni mecanismos de edición. Distinguir edición de memoria de inteligencia y telepatía.
