@@ -34,3 +34,5 @@ Alternativa transversal: reutilizar capacidades genéricas existentes si acredit
 ## Reserva R-LORE-02 — consolidación posterior a ratificación
 
 Mantener C-01–12 como identificadores únicos. Cruzar cada origen LC de la tabla con [addendum GDD](../../01_DISENO_VIDEOJUEGO/ACTUALIZACION_LORE-01.md), [trazabilidad GDD histórica](../../01_DISENO_VIDEOJUEGO/TRAZABILIDAD.md) y [planificación](../03_PLANIFICACION/README.md); consolidar correspondencias con requisitos existentes antes de formalizar cualquier petición, no crear duplicados. C-07/C-08, privacidad diferencial (C-03), persistencia (C-06), multiescala (C-02) y rendimiento (C-12) no acreditados para POSEIDÓN. La prueba temporal 50–100/~500 años es propuesta: definir perfiles, métricas y umbrales en futuro contrato, sin extrapolar pruebas de NPC. No asignar versión ni unidad externa. La consolidación formal queda condicionada a ratificación documental.
+
+Actualización 02/01/2027: ratificación e integración LORE-01 verificadas. Se satisface la condición previa para consolidación semántica futura; esta actualización no ejecuta dicha consolidación ni formaliza peticiones. [Acta](../05_ACTAS/LORE-01-CIERRE.md).
