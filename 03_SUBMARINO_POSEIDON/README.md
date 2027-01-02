@@ -24,3 +24,5 @@ SUB-01.4: [especificación funcional de la nave estelar y matriz de aceptación]
 SUB-01.5: [especificación funcional de la IA y matriz de aceptación](FUNCIONAL/SUB-01.5.9.md), nueve bloques entregados para revisión. SUB-01.6 pendiente de autorización. Ficha canónica preservada.
 
 SUB-01.6: [inteligencia y conocimiento adquirido: especificación y matriz](FUNCIONAL/SUB-01.6.9.md), nueve bloques entregados para revisión. SUB-01.7 pendiente de autorización. Ficha canónica preservada.
+
+SUB-01.7: [integración funcional y cierre](FUNCIONAL/SUB-01.7.12.md), doce bloques entregados, 14 escenarios de aceptación documental. SUB-01.8 pendiente de autorización. Sin contratos certificados.
