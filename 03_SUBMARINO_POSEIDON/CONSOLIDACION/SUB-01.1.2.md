@@ -34,6 +34,8 @@ Estado: consolidación documental propuesta, no nueva decisión ni especificaci�
 
 ## Controles de consolidación
 
-Conservar geometría 200/30/20/25/20 m, 150 nudos ambos modos, sin vuelo; A* silueta e interior no definitivos. Protección no absoluta frente a efectos físicos; robots sin autorreparación implícita; teletransporte orbital; medicina sin resurrección; fiabilidad orientativa no tasa universal.
+Control histórico de SUB-01 (no instrucción vigente): conservar en el inventario original geometría 200/30/20/25/20 m, 150 nudos ambos modos, sin vuelo; A* silueta e interior no definitivos. Protección no absoluta frente a efectos físicos; robots sin autorreparación implícita; teletransporte orbital; medicina sin resurrección; fiabilidad orientativa no tasa universal.
 
 No se modifica la ficha histórica ni se eleva A* o P a A. Desarrollo funcional posterior sujeto a autorización.
+
+**Precedencia SUB-02.1 (02/01/2027):** el límite de velocidad de 150 nudos de este registro es histórico y queda expresamente superado por LC07-05 vigente: 30 nudos (55,56 km/h) en superficie e inmersión. Consultar [ficha vigente](../POSEIDON.md).

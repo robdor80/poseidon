@@ -74,3 +74,7 @@ Confirmación conjunta del director recibida tras enumerar los tres puntos de RE
 | H02-01 | LC15-08 | A expresa | Director, 02/01/2027, confirmación conjunta de los tres puntos solicitados para REV-02, punto 3: nuevas ramificaciones dentro de otras ramificaciones, sin límite artificial salvo recursos informáticos disponibles. No constituye garantía de capacidad ni contrato técnico. |
 | H02-02 | LC15-05 | A expresa | Pausa absoluta sin avance del mundo, consulta y planificación (25.07). |
 | H02-03 | P-08 | P | Admisión, publicación y ejecución de órdenes durante pausa; pendiente de diseño. No modifica LC15-06/07. |
+
+## Precedencia posterior de velocidad — SUB-02.1
+
+**Precedencia SUB-02.1 (02/01/2027):** el límite de velocidad de 150 nudos de este registro es histórico y queda expresamente superado por LC07-05 vigente: 30 nudos (55,56 km/h) en superficie e inmersión. H01-02 conserva su validez histórica en el corte LORE-01, no como especificación actual. Véase [ficha propietaria](../03_SUBMARINO_POSEIDON/POSEIDON.md), [cotejo semántico](../03_SUBMARINO_POSEIDON/REVISION/SUB-01.9.2.md) y [cotejo transversal](../03_SUBMARINO_POSEIDON/REVISION/SUB-01.9.7.md).

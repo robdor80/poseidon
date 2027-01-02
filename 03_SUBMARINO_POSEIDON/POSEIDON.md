@@ -9,11 +9,11 @@ Ciencia ficción; no ingeniería naval, especificaciones de fabricación u opera
 |---|---|---|---|
 | LC07-01 | A | Nombre Poseidón elegido por simbología de mitología humana; no vocablo Iksent. | Pregunta final 5 |
 | LC07-02 | A | Única base principal móvil, opera sumergida y en superficie acuática; no vuela ni viaja por espacio, depende de nave para despliegue. | Poseidón; 08 |
-| LC07-03 | A | Eslora 200 m; manga proa 30 m, centro 20 m, popa 25 m; calado 20 m. Sustituye toda geometría anterior. | Validación director H01-01 (02/01/2027) |
-| LC07-04 | A* | Silueta orgánica no lineal, ensanchamiento proa, cintura y ligero ensanchamiento popa; sin castillo/torre ni periscopio; elementos extraterrestres visuales pendientes. | Aprobación contextual de esquema; H01-03 |
-| LC07-05 | A | Velocidad máxima 150 nudos (277,8 km/h) en superficie y sumergido. | Validación director H01-02 (02/01/2027) |
+| LC07-03 | A | Eslora 600 m; manga proa 100 m, centro 60 m, popa 85 m; altura general 45 m. Calado nominal en superficie 35 m; altura emergida nominal 10 m (decisión estética del director, no cálculo naval). Sustituye las dimensiones anteriores (200/30/20/25 m y calado 20 m). | Aprobación director SUB-02.1 (02/01/2027) |
+| LC07-04 | A* | Silueta orgánica no lineal, proa redondeada, cintura y ensanchamiento popa; techo y base planos en tramo general; estrechamiento vertical final de popa con curva superior más larga que inferior y extremo truncado. Sección transversal variable: laterales ovalados estilizados casi en punta redondeada en proa y popa, prácticamente verticales en centro; transiciones suaves. Sin torre ni periscopio. | Aprobación contextual de esquema; H01-03 |
+| LC07-05 | A | Velocidad máxima 30 nudos (55,56 km/h) en superficie y sumergido. Prioridad: invisibilidad y discreción; no extrapolar este límite a drones o vehículos subordinados. | Revisión expresa director SUB-02 (02/01/2027) |
 | LC07-06 | A | Acceso a todas las profundidades terrestres, incluida fosa de Marianas (~11 km), sin pérdida por presión en operación normal. | 01.02; 03 |
-| LC07-07 | A | Propulsión direccional tipo toberas; muy ágil para tamaño; ascensos/descensos/giros eficaces; gravedad, inercia y medio se respetan. No imponer maniobrabilidad tridimensional absoluta. | 01.03 |
+| LC07-07 | A | Propulsión direccional mediante una única tobera principal de gran tamaño, sin hélices; muy ágil para tamaño; ascensos/descensos/giros eficaces; gravedad, inercia y medio se respetan. No imponer maniobrabilidad tridimensional absoluta. | 01.03 |
 | LC07-08 | A | Camuflaje/invisibilidad óptica y radar; virtualmente indetectable por medios humanos si no desea ser detectado; las perturbaciones físicas (olas, estela, ruido a máxima velocidad) pueden excepcionalmente delatar anomalías. No modelar vulnerabilidades artificiales. | 01.04; 02.01 |
 | LC07-09 | A | Tres escudos energéticos exteriores primario, secundario y terciario; prácticamente impenetrables por armamento humano contemporáneo, incluso detonación extrema; posibles daños por transmisión física/sacudida del agua. | 03 |
 | LC07-10 | A | Escudo estructural interno situado entre dos cascos, conserva integridad y forma a presión extrema. | 03 |
@@ -25,6 +25,12 @@ Ciencia ficción; no ingeniería naval, especificaciones de fabricación u opera
 | LC07-16 | A | Interior preparado para seres humanos, tecnológicamente impresionante; confort y recepción de visitantes posibles. | 09 |
 | LC07-17 | A* | Lista interior provisional aprobada sin cerrar: puente, inteligencia, reuniones, dependencias privadas, camarotes invitados, salón/comedor, enfermería, laboratorio, custodia, hangar, zonas técnicas. No fijar cubiertas, metraje ni plano. | 09 aprobación abierta |
 | LC07-18 | A | Único ocupante Iksent; IA gestiona ordinariamente, Regente manda. Posibilidad de invitados humanos sin tripulación adicional. | 10; 11 |
+
+## Registro de revisión SUB-02.1
+
+02/01/2027: el director sustituye el límite histórico de LC07-05 (150 nudos, 277,8 km/h) por 30 nudos (55,56 km/h).
+
+02/01/2027: el director aprueba 600/100/60/85/45 m y la sección transversal variable. La decisión histórica H01-01 queda superada, no eliminada del historial. Tobera circular única orientable (empuje vectorial ficticio), parcialmente sobresaliente, abrazada por el estrechamiento progresivo de popa; vistas conceptuales superior, lateral y posterior aprobadas por el director. Línea de flotación nominal aprobada: 35 m sumergidos y 10 m emergidos. Diámetro exterior de tobera aprobado por el director: 30 m, opción C. Curvas exactas pendientes; dimensiones de carácter visual y ficticio, no de fabricación; geometría conceptual de ficción, no plano de fabricación.
 
 ## Capacidades funcionales y servicios
 
