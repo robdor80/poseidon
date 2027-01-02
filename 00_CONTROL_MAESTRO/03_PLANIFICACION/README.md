@@ -7,3 +7,5 @@ Antes de comenzar/reanudar consultar índice 00, main, PR abiertas, decisiones y
 R-LORE-02: tras ratificación, consolidar los C-01–12 con requisitos GDD existentes y planificación externa, usando el [registro candidato](../09_PETICIONES_A_CORERPG/LORE-01_CANDIDATOS.md), sin duplicar solicitudes ni asignar unidad/versión externa. UD-03.07/08 conservan prioridad; contratos y pruebas específicos pendientes.
 
 LORE-01: [acta](../05_ACTAS/LORE-01-CIERRE.md). Próximo encargo requiere autorización; consolidación semántica C-01–12 pendiente, sin comprometer unidades externas.
+
+SUB-01: consolidación semántica C-01–12 completada documentalmente, sin formalizar contratos ni peticiones; [acta](../05_ACTAS/SUB-01-CIERRE.md). Siguiente SUB-02, diseño físico/cubiertas, nuevo encargo del director; no iniciado.
