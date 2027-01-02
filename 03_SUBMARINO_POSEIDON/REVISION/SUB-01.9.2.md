@@ -41,3 +41,5 @@ ID SUB-01.9.2 | 2027-01-02 | revisión interna documental. [Apertura](SUB-01.9.1
 - S9-06 (P2): modificaciones humanas, transporte orbital concreto y confort/lista interior; precisados [2.7](../FUNCIONAL/SUB-01.2.7.md), [2.8](../FUNCIONAL/SUB-01.2.8.md), [2.9](../FUNCIONAL/SUB-01.2.9.md).
 
 Siete documentos modificados, cada modificación se recuperó con texto exacto antes de continuar. 29/29 cotejados (27 A, 2 A*). No se altera ficha fuente ni P-03/07/08/17; las especificaciones siguen propuestas de diseño. Aceptación documental: preservación de semántica y diferenciación capacidad/autoridad/resultado; casos runtime NOT_RUN. 
+
+**Precedencia SUB-02.1 (02/01/2027):** el límite de velocidad de 150 nudos de este registro es histórico y queda expresamente superado por LC07-05 vigente: 30 nudos (55,56 km/h) en superficie e inmersión. Véase [rectificación posterior](../../02_HISTORIA_Y_LORE/RECTIFICACIONES.md#precedencia-posterior-de-velocidad--sub-021). El cotejo original permanece histórico.
