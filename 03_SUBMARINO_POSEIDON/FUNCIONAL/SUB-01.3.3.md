@@ -3,7 +3,7 @@
 Estado: propuesta funcional, 2027-01-02. Autorización del director: SUB-01.3 exclusivamente. Fuente [Regente](../REGENTE.md), LC05-10/11/21; [rectificaciones](../../02_HISTORIA_Y_LORE/RECTIFICACIONES.md).
 
 ## Canon
-No dolor físico por lesiones; forma regenerable y destrucción de forma no mata. Campos energéticos específicos pueden contenerlo, fuera de tecnología humana contemporánea. Destrucción de esencia puede causar muerte.
+No siente daño ni dolor físico de lesiones; la manifestación se regenera por ser energía hecha materia, no por fisiología humana. Destrucción de forma no mata. Campos energéticos específicos pueden contenerlo, fuera de tecnología humana contemporánea. Destrucción de esencia puede causar muerte definitiva.
 
 ## Comportamiento y datos funcionales
 Separar integridad de manifestación, existencia de esencia y restricción de movilidad. Daño a forma no dispara fallecimiento de entidad; recuperación sin tiempos inventados. Fallecimiento de esencia es transición distinta, mecanismo no especificado. Consejo puede disponer sucesión, sin regla automática.
