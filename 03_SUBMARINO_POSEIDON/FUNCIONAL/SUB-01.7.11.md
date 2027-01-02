@@ -13,7 +13,7 @@ Catálogo documental, no pruebas ejecutadas.
 | INT-04 | Pausa durante traslado | Sin progreso temporal; consulta/planificación sin avance; admisión/publicación/ejecución de órdenes preparadas P-08. Contraste complementario: avance con aviso conocido detiene aceleración, sin hechos desconocidos ni salto causal. |
 | INT-05 | Observación contradictoria | Informe conserva evidencia e incertidumbre |
 | INT-06 | Emergencia sin permiso ofensivo | Protección/alerta, no ataque autónomo |
-| INT-07 | Confirmación gubernamental y ocultación posterior | Protocolo permanece activo |
+| INT-07 | Tres variantes independientes desde protocolo inactivo: A revelación voluntaria a un gobierno; B revelación voluntaria pública mundial; C descubrimiento involuntario confirmado por gobierno. En cada una, reocultación/cese de contacto y restauración de continuidad posterior. Controles: sospecha no confirmada y descubrimiento individual aislado. | A/B/C activan idéntico estado administrativo y obligación LC06-09, persistentes tras ocultación/restauración; vistas de actores no necesariamente iguales (CP-03). Sospecha no activa automáticamente; individuo aislado no activa necesariamente, umbrales P-06 pendientes. |
 | INT-08 | Ayuda selectiva durante evaluación | Respuesta emergente, no cooperación garantizada; retirada de objeto Iksent no borra conocimiento/desarrollo independiente. |
 | INT-09 | Destrucción de forma humana | Esencia no fallece automáticamente |
 | INT-10 | Muerte definitiva | Decisión de Consejo posible, transición pendiente |
