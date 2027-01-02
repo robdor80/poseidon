@@ -16,3 +16,5 @@ Las capacidades pertenecen al universo ficticio. No es manual técnico, simulado
 [Encargo](SUB-01-ENCARGO.md). [Inventario y trazabilidad](CONSOLIDACION/SUB-01.1.8.md). Las cabeceras históricas de fichas reflejan su origen, no el estado vigente de ratificación; prevalece el [acta de cierre](../00_CONTROL_MAESTRO/05_ACTAS/LORE-01-CIERRE.md). No implica certificación funcional.
 
 SUB-01.2: [especificación funcional del Poseidón y matriz de aceptación](FUNCIONAL/SUB-01.2.10.md), diez bloques entregados para revisión; autorización del director limitada a esta fase. SUB-01.3 pendiente. Canon original preservado.
+
+SUB-01.3: [especificación funcional del Regente y matriz de aceptación](FUNCIONAL/SUB-01.3.9.md), nueve bloques entregados para revisión. SUB-01.4 pendiente de autorización. Ficha canónica preservada.
