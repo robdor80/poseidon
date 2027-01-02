@@ -9,7 +9,7 @@ Ciencia ficción; no ingeniería naval, especificaciones de fabricación u opera
 |---|---|---|---|
 | LC07-01 | A | Nombre Poseidón elegido por simbología de mitología humana; no vocablo Iksent. | Pregunta final 5 |
 | LC07-02 | A | Única base principal móvil, opera sumergida y en superficie acuática; no vuela ni viaja por espacio, depende de nave para despliegue. | Poseidón; 08 |
-| LC07-03 | A | Eslora 600 m; manga proa 100 m, centro 60 m, popa 85 m; altura general 45 m. Calado en superficie pendiente. Sustituye las dimensiones anteriores (200/30/20/25 m y calado 20 m). | Aprobación director SUB-02.1 (02/01/2027) |
+| LC07-03 | A | Eslora 600 m; manga proa 100 m, centro 60 m, popa 85 m; altura general 45 m. Calado nominal en superficie 35 m; altura emergida nominal 10 m (decisión estética del director, no cálculo naval). Sustituye las dimensiones anteriores (200/30/20/25 m y calado 20 m). | Aprobación director SUB-02.1 (02/01/2027) |
 | LC07-04 | A* | Silueta orgánica no lineal, proa redondeada, cintura y ensanchamiento popa; techo y base planos en tramo general; estrechamiento vertical final de popa con curva superior más larga que inferior y extremo truncado. Sección transversal variable: laterales ovalados estilizados casi en punta redondeada en proa y popa, prácticamente verticales en centro; transiciones suaves. Sin torre ni periscopio. | Aprobación contextual de esquema; H01-03 |
 | LC07-05 | A | Velocidad máxima 150 nudos (277,8 km/h) en superficie y sumergido. | Validación director H01-02 (02/01/2027) |
 | LC07-06 | A | Acceso a todas las profundidades terrestres, incluida fosa de Marianas (~11 km), sin pérdida por presión en operación normal. | 01.02; 03 |
@@ -28,7 +28,7 @@ Ciencia ficción; no ingeniería naval, especificaciones de fabricación u opera
 
 ## Registro de revisión SUB-02.1
 
-02/01/2027: el director aprueba 600/100/60/85/45 m y la sección transversal variable. La decisión histórica H01-01 queda superada, no eliminada del historial. Tobera circular única orientable (empuje vectorial ficticio), parcialmente sobresaliente, abrazada por el estrechamiento progresivo de popa; vistas conceptuales superior, lateral y posterior aprobadas por el director. Curvas exactas, diámetro de tobera y línea de flotación pendientes; geometría conceptual de ficción, no plano de fabricación.
+02/01/2027: el director aprueba 600/100/60/85/45 m y la sección transversal variable. La decisión histórica H01-01 queda superada, no eliminada del historial. Tobera circular única orientable (empuje vectorial ficticio), parcialmente sobresaliente, abrazada por el estrechamiento progresivo de popa; vistas conceptuales superior, lateral y posterior aprobadas por el director. Línea de flotación nominal aprobada: 35 m sumergidos y 10 m emergidos. Curvas exactas y diámetro de tobera pendientes; geometría conceptual de ficción, no plano de fabricación.
 
 ## Capacidades funcionales y servicios
 
