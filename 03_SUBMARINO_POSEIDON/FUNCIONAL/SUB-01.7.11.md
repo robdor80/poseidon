@@ -10,19 +10,19 @@ Catálogo documental, no pruebas ejecutadas.
 | INT-01 | Despliegue inicial | Mismo Poseidón pasa a ubicación terrestre; IA única |
 | INT-02 | Orden condicionada vigente y evidencia suficiente | Actuación autorizada y resultado causal registrado |
 | INT-03 | Revocación antes de activación | No nueva actuación; historial intacto |
-| INT-04 | Pausa durante traslado | Sin progreso temporal; política de nuevas órdenes pendiente |
+| INT-04 | Pausa durante traslado | Sin progreso temporal; consulta/planificación sin avance; admisión/publicación/ejecución de órdenes preparadas P-08. Contraste complementario: avance con aviso conocido detiene aceleración, sin hechos desconocidos ni salto causal. |
 | INT-05 | Observación contradictoria | Informe conserva evidencia e incertidumbre |
 | INT-06 | Emergencia sin permiso ofensivo | Protección/alerta, no ataque autónomo |
 | INT-07 | Confirmación gubernamental y ocultación posterior | Protocolo permanece activo |
-| INT-08 | Ayuda selectiva | Respuesta emergente, no cooperación garantizada |
+| INT-08 | Ayuda selectiva durante evaluación | Respuesta emergente, no cooperación garantizada; retirada de objeto Iksent no borra conocimiento/desarrollo independiente. |
 | INT-09 | Destrucción de forma humana | Esencia no fallece automáticamente |
 | INT-10 | Muerte definitiva | Decisión de Consejo posible, transición pendiente |
 | INT-11 | Restauración con efecto consumado | No duplicación de efecto |
 | INT-12 | Rama dentro de rama | Aislamiento de cambios y conocimiento posterior |
-| INT-13 | Mentoría autorizada | Continuidad terrestre posible |
+| INT-13 | Mentoría autorizada por Consejo | Continuidad terrestre posible, conserva ambas naves y puede solicitar recursos. Negativa/no solicitud P-11. |
 | INT-14 | Reseteo narrativo | Cierre de partida, no rollback |
 
 ## Aceptación propuesta
-Cada caso tiene resultado esperado o pendiente explícito; no marcar PASS runtime. Casos dependientes de P requieren contrato antes de implementación.
+Cada caso tiene resultado esperado o pendiente explícito; no marcar PASS runtime. Las variantes con cuestión P sin regla acordada quedan bloqueadas para ejecución, no se inventa una salida. Casos dependientes de P requieren contrato antes de implementación.
 
 Sin contrato, API ni prueba runtime. No modificar CoreRPG.
