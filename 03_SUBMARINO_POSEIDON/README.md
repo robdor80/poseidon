@@ -20,3 +20,5 @@ SUB-01.2: [especificación funcional del Poseidón y matriz de aceptación](FUNC
 SUB-01.3: [especificación funcional del Regente y matriz de aceptación](FUNCIONAL/SUB-01.3.9.md), nueve bloques entregados para revisión. SUB-01.4 pendiente de autorización. Ficha canónica preservada.
 
 SUB-01.4: [especificación funcional de la nave estelar y matriz de aceptación](FUNCIONAL/SUB-01.4.8.md), ocho bloques entregados para revisión. SUB-01.5 pendiente de autorización. Ficha canónica preservada.
+
+SUB-01.5: [especificación funcional de la IA y matriz de aceptación](FUNCIONAL/SUB-01.5.9.md), nueve bloques entregados para revisión. SUB-01.6 pendiente de autorización. Ficha canónica preservada.
